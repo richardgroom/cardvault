@@ -1,4 +1,4 @@
-# CardVault Personal 2.0
+# CardVault Personal 2.1
 
 Static mobile-first PWA. No account, database server, paid API or subscription required. **This repository contains app code only. Do not upload any private backups or photos here.**
 
@@ -14,3 +14,6 @@ Capture a photo, copy the identification prompt to ChatGPT, attach the same phot
 
 ## Update
 Upload only updated app files to the same repository, preserving the URL. Export a backup before updating. The app stores data separately from source files. Do not host earlier preloaded builds.
+
+## New in 2.1: multiple-card scanning
+Select Scan > Multiple cards. Capture individual cards one at a time, select multiple gallery photos, or capture a group photo and draw a rectangle around each card to add separate crops. Download numbered contact sheets and attach them to ChatGPT using the batch prompt. Paste the returned JSON array, review all cards and save together. Maximum 30 cards per batch. The unsaved batch is in memory only; save before closing or refreshing. No automatic crop detection or live AI API. Update index.html and sw.js in the existing repository root (same URL); back up the collection first. No private card images or data are included.
